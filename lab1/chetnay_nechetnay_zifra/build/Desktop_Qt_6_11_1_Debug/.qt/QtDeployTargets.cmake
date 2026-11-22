@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_chetnay_nechetnay_zifra_FILE /home/viuuga/projects/MatModelsArtifIntel/lab1/chetnay_nechetnay_zifra/build/Desktop_Qt_6_11_1_Debug/chetnay_nechetnay_zifra)
+set(__QT_DEPLOY_TARGET_chetnay_nechetnay_zifra_TYPE EXECUTABLE)

@@ -1,0 +1,3 @@
+/home/viuuga/projects/MatModelsArtifIntel/lab2/classifier_rucopis_zifra/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/classifier_rucopis_zifra.dir
+/home/viuuga/projects/MatModelsArtifIntel/lab2/classifier_rucopis_zifra/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/edit_cache.dir
+/home/viuuga/projects/MatModelsArtifIntel/lab2/classifier_rucopis_zifra/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/rebuild_cache.dir

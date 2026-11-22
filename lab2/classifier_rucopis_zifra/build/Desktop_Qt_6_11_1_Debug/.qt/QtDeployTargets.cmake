@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_classifier_rucopis_zifra_FILE /home/viuuga/projects/MatModelsArtifIntel/lab2/classifier_rucopis_zifra/build/Desktop_Qt_6_11_1_Debug/classifier_rucopis_zifra)
+set(__QT_DEPLOY_TARGET_classifier_rucopis_zifra_TYPE EXECUTABLE)

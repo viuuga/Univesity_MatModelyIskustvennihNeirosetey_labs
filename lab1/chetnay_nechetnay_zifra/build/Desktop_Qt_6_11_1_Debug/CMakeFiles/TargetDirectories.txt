@@ -1,0 +1,3 @@
+/home/viuuga/projects/MatModelsArtifIntel/lab1/chetnay_nechetnay_zifra/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/chetnay_nechetnay_zifra.dir
+/home/viuuga/projects/MatModelsArtifIntel/lab1/chetnay_nechetnay_zifra/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/edit_cache.dir
+/home/viuuga/projects/MatModelsArtifIntel/lab1/chetnay_nechetnay_zifra/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/rebuild_cache.dir

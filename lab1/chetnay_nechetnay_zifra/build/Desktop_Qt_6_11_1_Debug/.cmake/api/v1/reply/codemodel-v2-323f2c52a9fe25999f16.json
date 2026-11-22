@@ -1,0 +1,60 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "chetnay_nechetnay_zifra",
+					"targetIndexes" : 
+					[
+						0
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "chetnay_nechetnay_zifra::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-chetnay_nechetnay_zifra-Debug-23db748530f7933ad22e.json",
+					"name" : "chetnay_nechetnay_zifra",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/viuuga/projects/MatModelsArtifIntel/lab1/chetnay_nechetnay_zifra/build/Desktop_Qt_6_11_1_Debug",
+		"source" : "/home/viuuga/projects/MatModelsArtifIntel/lab1/chetnay_nechetnay_zifra"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
