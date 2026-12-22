@@ -1,0 +1,11 @@
+# ninja log v7
+3	422	1797950920446672625	CMakeFiles/cetyHopfilda.dir/hopfield.cpp.o	389ff07393cf60f9
+3	1866	1797950920445195517	CMakeFiles/cetyHopfilda.dir/main.cpp.o	3f8290af5a863160
+3	1659	1797950920446534184	CMakeFiles/cetyHopfilda.dir/dataset.cpp.o	3fe4f18883ffb5bc
+1866	2250	1797950922308199262	cetyHopfilda	e947b161b7b8d10d
+3	269	1797951142575752194	build.ninja	e68662abdeed396e
+3	267	1797951142575752194	build.ninja	e68662abdeed396e
+3	415	1797951142600195833	CMakeFiles/cetyHopfilda.dir/hopfield.cpp.o	5e151b0339f819b8
+3	1601	1797951142600040274	CMakeFiles/cetyHopfilda.dir/dataset.cpp.o	27e3088533d498f
+3	1802	1797951142599751576	CMakeFiles/cetyHopfilda.dir/main.cpp.o	4036892dd4f98562
+1802	2164	1797951144398705353	cetyHopfilda	e947b161b7b8d10d

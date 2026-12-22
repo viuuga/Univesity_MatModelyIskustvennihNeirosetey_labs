@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_cetyHopfilda_FILE /home/viuuga/projects/MatModelsArtifIntel/lab3/cetyHopfilda/build/Desktop_Qt_6_11_1_Debug/cetyHopfilda)
+set(__QT_DEPLOY_TARGET_cetyHopfilda_TYPE EXECUTABLE)

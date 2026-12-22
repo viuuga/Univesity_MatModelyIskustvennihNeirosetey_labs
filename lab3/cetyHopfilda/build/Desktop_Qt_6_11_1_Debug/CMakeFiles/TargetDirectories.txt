@@ -1,0 +1,7 @@
+/home/viuuga/projects/MatModelsArtifIntel/lab3/cetyHopfilda/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/cetyHopfilda.dir
+/home/viuuga/projects/MatModelsArtifIntel/lab3/cetyHopfilda/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/edit_cache.dir
+/home/viuuga/projects/MatModelsArtifIntel/lab3/cetyHopfilda/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/rebuild_cache.dir
+/home/viuuga/projects/MatModelsArtifIntel/lab3/cetyHopfilda/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/list_install_components.dir
+/home/viuuga/projects/MatModelsArtifIntel/lab3/cetyHopfilda/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/install.dir
+/home/viuuga/projects/MatModelsArtifIntel/lab3/cetyHopfilda/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/install/local.dir
+/home/viuuga/projects/MatModelsArtifIntel/lab3/cetyHopfilda/build/Desktop_Qt_6_11_1_Debug/CMakeFiles/install/strip.dir
