@@ -2,11 +2,13 @@
 
 #include <cmath>
 #include <random>
-#include <fstream>
 #include <iostream>
 #include <iomanip>
 
 static inline double sigmoid(double net) { return 1.0 / (1.0 + std::exp(-net)); }
+
+
+
 
 Perceptron::Perceptron(int inputs, int outputs, double eta, unsigned seed)
     : in_(inputs), out_(outputs), eta_(eta),
@@ -18,6 +20,9 @@ Perceptron::Perceptron(int inputs, int outputs, double eta, unsigned seed)
         for (int i = 0; i < in_; ++i)
             w_[j][i] = dist(rng);
 }
+
+
+
 
 Perceptron::Vector Perceptron::forward(const Vector &x) const
 {
@@ -32,6 +37,9 @@ Perceptron::Vector Perceptron::forward(const Vector &x) const
     return y;
 }
 
+
+
+
 int Perceptron::classify(const Vector &x) const
 {
     const Vector y = forward(x);
@@ -40,6 +48,9 @@ int Perceptron::classify(const Vector &x) const
         if (y[j] > y[best]) best = j;
     return best;
 }
+
+
+
 
 double Perceptron::trainEpoch(const std::vector<Vector> &X, const std::vector<Vector> &T)
 {
@@ -63,6 +74,8 @@ double Perceptron::trainEpoch(const std::vector<Vector> &X, const std::vector<Ve
     return sum / (X.size() * out_);
 }
 
+
+
 double Perceptron::mse(const std::vector<Vector> &X, const std::vector<Vector> &T) const
 {
     double sum = 0.0;
@@ -76,6 +89,8 @@ double Perceptron::mse(const std::vector<Vector> &X, const std::vector<Vector> &
     return sum / (X.size() * out_);
 }
 
+
+
 int Perceptron::countErrors(const std::vector<Vector> &X, const std::vector<int> &labels) const
 {
     int err = 0;
@@ -83,6 +98,8 @@ int Perceptron::countErrors(const std::vector<Vector> &X, const std::vector<int>
         err += (classify(X[k]) != labels[k]);
     return err;
 }
+
+
 
 int Perceptron::train(const std::vector<Vector> &X, const std::vector<Vector> &T,
                       const std::vector<int> &labels, int maxEpochs, double stopMse,
@@ -92,10 +109,15 @@ int Perceptron::train(const std::vector<Vector> &X, const std::vector<Vector> &T
         const double m  = trainEpoch(X, T);
         const int    err = countErrors(X, labels);
 
+
+
+
         if (verbose && (ep <= 5 || ep % 50 == 0))
             std::cout << "  эпоха " << std::setw(5) << ep
                       << "   MSE = " << std::fixed << std::setprecision(5) << m
                       << "   ошибок: " << err << " / " << X.size() << '\n';
+
+
 
         if (err == 0 && m < stopMse) {
             if (verbose)
@@ -104,5 +126,8 @@ int Perceptron::train(const std::vector<Vector> &X, const std::vector<Vector> &T
             return ep;
         }
     }
+
+
+
     return -1;
 }

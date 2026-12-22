@@ -6,14 +6,14 @@
 
 constexpr int IMG_W      = 8;
 constexpr int IMG_H      = 16;
-constexpr int N_FEATURES = IMG_W * IMG_H;   // 128 входов
-constexpr int N_CLASSES  = 10;              // 10 нейронов
+constexpr int N_FEATURES = IMG_W * IMG_H;
+constexpr int N_CLASSES  = 10;
 
 struct DigitSample
 {
     int digit = 0;
-    std::vector<double> x;   // 128 признаков {0,1}
-    std::vector<double> t;   // one-hot вектор из 10 элементов
+    std::vector<double> x;
+    std::vector<double> t;
 };
 
 bool loadDataset(const QString &dir, std::vector<DigitSample> &samples, QString &error);
